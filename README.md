@@ -2,4 +2,4 @@
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=CoronaZero)
 
-个人博客: <https://corona.dreamweaver.top/>
+个人博客: <https://blog.dreamweaver.top/>
